@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: flask-app
-          image: vaishnavinawale2404/flask-app:1
+          image: vaishnavinawale2404/flask-app:4
           imagePullPolicy: Always
 
           ports:
